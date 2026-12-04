@@ -9,7 +9,7 @@
   </defs>
   <rect width="1180" height="272" fill="url(#sbg)"/>
   <text x="44" y="46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="3.2" fill="#818cf8">// GITHUB · LAST 12 MONTHS</text>
-  <text x="1136" y="46" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5d6b82">更新于 2026-12-03</text>
+  <text x="1136" y="46" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5d6b82">更新于 2026-12-04</text>
   <rect x="44" y="58" width="1092" height="1" fill="url(#srule)" opacity="0.5"/>
 
   <text x="57" y="88" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#5d6b82">DEC</text>
@@ -393,14 +393,15 @@
 <rect x="720" y="126" width="10" height="10" rx="2.6" fill="#161d2c"/>
 <rect x="720" y="139" width="10" height="10" rx="2.6" fill="#161d2c"/>
 <rect x="720" y="152" width="10" height="10" rx="2.6" fill="#161d2c"/>
+<rect x="720" y="165" width="10" height="10" rx="2.6" fill="#161d2c"/>
 
   <text x="44" y="204" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.6" fill="#5d6b82">LANGUAGES</text>
   <rect x="44" y="214" width="660" height="8" rx="4" fill="#161d2c"/>
-<rect x="44" y="214" width="249.9910985072625" height="8" rx="4" fill="#A97BFF"/>
-<rect x="293.9910985072625" y="214" width="234.88759450758582" height="8" rx="0" fill="#f1e05a"/>
-<rect x="528.8786930148483" y="214" width="75.42812760686176" height="8" rx="0" fill="#3572A5"/>
-<rect x="604.30682062171" y="214" width="54.19919315928387" height="8" rx="0" fill="#178600"/>
-<rect x="658.5060137809938" y="214" width="25.763473416199297" height="8" rx="0" fill="#3178c6"/>
+<rect x="44" y="214" width="249.937989156205" height="8" rx="4" fill="#A97BFF"/>
+<rect x="293.937989156205" y="214" width="234.94362327668728" height="8" rx="0" fill="#f1e05a"/>
+<rect x="528.8816124328923" y="214" width="75.41210328066533" height="8" rx="0" fill="#3572A5"/>
+<rect x="604.2937157135576" y="214" width="54.187678813398286" height="8" rx="0" fill="#178600"/>
+<rect x="658.4813945269559" y="214" width="25.75800009589992" height="8" rx="0" fill="#3178c6"/>
   <circle cx="44" cy="240" r="3.5" fill="#A97BFF"/>
   <text x="54" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b98ad">Kotlin 38%</text>
   <circle cx="174" cy="240" r="3.5" fill="#f1e05a"/>
