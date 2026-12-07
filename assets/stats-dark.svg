@@ -9,7 +9,7 @@
   </defs>
   <rect width="1180" height="272" fill="url(#sbg)"/>
   <text x="44" y="46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="3.2" fill="#818cf8">// GITHUB · LAST 12 MONTHS</text>
-  <text x="1136" y="46" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5d6b82">更新于 2026-12-06</text>
+  <text x="1136" y="46" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5d6b82">更新于 2026-12-07</text>
   <rect x="44" y="58" width="1092" height="1" fill="url(#srule)" opacity="0.5"/>
 
   <text x="96" y="88" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#5d6b82">JAN</text>
@@ -388,15 +388,16 @@
 <rect x="707" y="152" width="10" height="10" rx="2.6" fill="#161d2c"/>
 <rect x="707" y="165" width="10" height="10" rx="2.6" fill="#161d2c"/>
 <rect x="707" y="178" width="10" height="10" rx="2.6" fill="#312e81"/>
-<rect x="720" y="100" width="10" height="10" rx="2.6" fill="#818cf8"/>
+<rect x="720" y="100" width="10" height="10" rx="2.6" fill="#c7d2fe"/>
+<rect x="720" y="113" width="10" height="10" rx="2.6" fill="#161d2c"/>
 
   <text x="44" y="204" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.6" fill="#5d6b82">LANGUAGES</text>
   <rect x="44" y="214" width="660" height="8" rx="4" fill="#161d2c"/>
-<rect x="44" y="214" width="237.221480455314" height="8" rx="4" fill="#A97BFF"/>
-<rect x="281.221480455314" y="214" width="223.56877274858175" height="8" rx="0" fill="#f1e05a"/>
-<rect x="504.79025320389576" y="214" width="71.79648032362904" height="8" rx="0" fill="#3572A5"/>
-<rect x="576.5867335275248" y="214" width="63.76371709850564" height="8" rx="0" fill="#178600"/>
-<rect x="640.3504506260304" y="214" width="40.355578966220165" height="8" rx="0" fill="#3178c6"/>
+<rect x="44" y="214" width="235.7655600982016" height="8" rx="4" fill="#A97BFF"/>
+<rect x="279.7655600982016" y="214" width="222.21972474413062" height="8" rx="0" fill="#f1e05a"/>
+<rect x="501.98528484233225" y="214" width="71.35583743972339" height="8" rx="0" fill="#3572A5"/>
+<rect x="573.3411222820556" y="214" width="64.40560161022421" height="8" rx="0" fill="#178600"/>
+<rect x="637.7467238922798" y="214" width="42.53382903177981" height="8" rx="0" fill="#3178c6"/>
   <circle cx="44" cy="240" r="3.5" fill="#A97BFF"/>
   <text x="54" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b98ad">Kotlin 36%</text>
   <circle cx="174" cy="240" r="3.5" fill="#f1e05a"/>
@@ -408,7 +409,7 @@
   <circle cx="564" cy="240" r="3.5" fill="#3178c6"/>
   <text x="574" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b98ad">TypeScript 6%</text>
 
-  <text x="790" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#e8eefc">124</text>
+  <text x="790" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#e8eefc">129</text>
   <text x="790" y="138" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.6" fill="#5d6b82">CONTRIBUTIONS</text>
   <text x="990" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#e8eefc">13</text>
   <text x="990" y="138" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.6" fill="#5d6b82">PUBLIC REPOS</text>
