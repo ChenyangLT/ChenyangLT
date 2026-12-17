@@ -9,7 +9,7 @@
   </defs>
   <rect width="1180" height="272" fill="url(#sbg)"/>
   <text x="44" y="46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="3.2" fill="#4f46e5">// GITHUB · LAST 12 MONTHS</text>
-  <text x="1136" y="46" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8a94a6">更新于 2026-12-16</text>
+  <text x="1136" y="46" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8a94a6">更新于 2026-12-17</text>
   <rect x="44" y="58" width="1092" height="1" fill="url(#srule)" opacity="0.5"/>
 
   <text x="83" y="88" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8a94a6">JAN</text>
@@ -391,29 +391,30 @@
 <rect x="720" y="100" width="10" height="10" rx="2.6" fill="#eaeef4"/>
 <rect x="720" y="113" width="10" height="10" rx="2.6" fill="#eaeef4"/>
 <rect x="720" y="126" width="10" height="10" rx="2.6" fill="#eaeef4"/>
-<rect x="720" y="139" width="10" height="10" rx="2.6" fill="#eaeef4"/>
+<rect x="720" y="139" width="10" height="10" rx="2.6" fill="#c7d2fe"/>
+<rect x="720" y="152" width="10" height="10" rx="2.6" fill="#eaeef4"/>
 
   <text x="44" y="204" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.6" fill="#8a94a6">LANGUAGES</text>
   <rect x="44" y="214" width="660" height="8" rx="4" fill="#eaeef4"/>
-<rect x="44" y="214" width="235.7655600982016" height="8" rx="4" fill="#A97BFF"/>
-<rect x="279.7655600982016" y="214" width="222.21972474413062" height="8" rx="0" fill="#f1e05a"/>
-<rect x="501.98528484233225" y="214" width="71.35583743972339" height="8" rx="0" fill="#3572A5"/>
-<rect x="573.3411222820556" y="214" width="64.40560161022421" height="8" rx="0" fill="#178600"/>
-<rect x="637.7467238922798" y="214" width="42.53382903177981" height="8" rx="0" fill="#3178c6"/>
+<rect x="44" y="214" width="226.82331027013436" height="8" rx="4" fill="#A97BFF"/>
+<rect x="270.82331027013436" y="214" width="213.79124903903337" height="8" rx="0" fill="#f1e05a"/>
+<rect x="484.6145593091677" y="214" width="87.84967097469817" height="8" rx="0" fill="#3572A5"/>
+<rect x="572.4642302838658" y="214" width="61.96278943831199" height="8" rx="0" fill="#178600"/>
+<rect x="634.4270197221779" y="214" width="40.92058185018107" height="8" rx="0" fill="#3178c6"/>
   <circle cx="44" cy="240" r="3.5" fill="#A97BFF"/>
-  <text x="54" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">Kotlin 36%</text>
+  <text x="54" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">Kotlin 34%</text>
   <circle cx="174" cy="240" r="3.5" fill="#f1e05a"/>
-  <text x="184" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">JavaScript 34%</text>
+  <text x="184" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">JavaScript 32%</text>
   <circle cx="304" cy="240" r="3.5" fill="#3572A5"/>
-  <text x="314" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">Python 11%</text>
+  <text x="314" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">Python 13%</text>
   <circle cx="434" cy="240" r="3.5" fill="#178600"/>
-  <text x="444" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">C# 10%</text>
+  <text x="444" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">C# 9%</text>
   <circle cx="564" cy="240" r="3.5" fill="#3178c6"/>
   <text x="574" y="244" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5b6779">TypeScript 6%</text>
 
-  <text x="790" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#0f172a">129</text>
+  <text x="790" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#0f172a">131</text>
   <text x="790" y="138" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.6" fill="#8a94a6">CONTRIBUTIONS</text>
-  <text x="990" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#0f172a">13</text>
+  <text x="990" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#0f172a">14</text>
   <text x="990" y="138" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.6" fill="#8a94a6">PUBLIC REPOS</text>
   <text x="790" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#0f172a">2</text>
   <text x="790" y="216" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.6" fill="#8a94a6">STARS EARNED</text>
